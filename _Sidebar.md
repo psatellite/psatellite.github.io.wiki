@@ -1,3 +1,3 @@
-[[MATLAB|MATLABtoolboxes]]
+[[MATLAB|MATLAB Toolboxes]]
 
 C++
